@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.png">
 <title>About us</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
@@ -12,12 +13,16 @@
   h2 { font-size:18px; margin:18px 0 8px; }
   p { margin-bottom:10px; color:#3a4149; }
   a.back { display:inline-block; margin-top:24px; color:#1a7f4e; }
+  .wrap{overflow-wrap:anywhere}
+  a:focus-visible{outline:3px solid #185ecd;outline-offset:3px}
+  .card,.grid>*{min-width:0}
+  @media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:10px}.wrap{padding:18px 12px}.btn{line-height:1.35}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>About us</h1>
-  <p>We are the manufacturer's shop: we sell original products directly, with no middlemen and no imitations.</p><p>Every order is confirmed by phone and paid only on delivery — no prepayment.</p><p>If you have questions about a product, delivery or an order, write to us: we reply within one business day.</p>
+  <p>We share your request with our partners so they can call you about your order.</p><p>During the call, check the quantity, total price and payment method.</p><p>Check the delivery fee and estimated arrival date before confirming your order.</p><p><a href="/kontakt.html">Contact</a></p>
   <a class="back" href="/">← Back to the main page</a>
 </div>
 </body>
